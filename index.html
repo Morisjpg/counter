@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="brojac.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+<body>
+
+    <h2>Brojac klikova na stranici</h2>
+    <p>Brojac klikova: <span id="brojac">0</span></p>
+    <button class="klikni">Klikni</button>
+    <button id="reset">Reset</button>
+    <button id="smanji">Smanji</button>
+    
+    
+
+    <!--napravi na stranici
+    jedan naslov
+    jedno dugme
+    jedan paragraf
+    sve treba da se nalazi na sredini stranice
+    dodaj google fonts-->
+
+
+
+    <script>
+        const klikni = document.querySelector('.klikni');
+        const brojac = document.getElementById('brojac');
+        const reset = document.getElementById('reset');
+        const smanji = document.getElementById('smanji');
+
+        let brojacKlikova = 0;
+
+        klikni.addEventListener('click', function(){
+            brojacKlikova++;
+            brojac.innerHTML = brojacKlikova;
+        });
+        
+        reset.addEventListener('click', function(){
+            brojacKlikova = 0;
+            brojac.innerHTML = brojacKlikova;
+        })
+
+        smanji.addEventListener('click', function(){
+            brojacKlikova--;
+            brojac.innerHTML = brojacKlikova;
+        })
+    </script>
+</body>
+</html>

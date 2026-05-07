@@ -1,0 +1,26 @@
+*{
+    text-align: center;
+    background-color: goldenrod;
+}
+
+body {
+  font-family: 'Oswald', sans-serif;
+
+}
+
+button{
+    background-color: blue;
+    border-radius: 45px;
+     margin: 2rem;
+    font-size: 20px;
+    padding: 1rem 3rem;
+    color: white;
+    font-family: 'Oswald', sans-serif;
+    
+    
+}
+
+p{
+    font-size: 20px;
+    margin: 2rem;
+}
